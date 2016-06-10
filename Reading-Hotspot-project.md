@@ -14,6 +14,7 @@ The hotspot periodically estimates the number of people in the area along with s
 The apps use the data from the server to show venue owners how busy their venue is throughout the week and over the months, building up a profile of how "hot" they are on a given night.  They can use this to measure the impact of different events to help them work out which artists pull in a crowd, or whether a Hawaii Night is better than a Summer Ball.  The Reading public can use the app to help plan their nights out, and to rate the events they go to.  For example they may want to go to a comedy show and then onto a live music event, but which venues are right for them and their kind of people?
 
 ## How does it work ...technically?
-For information on the physical device go to [[Hotspot devices]] 
-For information on the apps go to [Apps]
+For information on the physical device go to [[Hotspot devices]]  
+For information on the server go to [[Hotspot server]]  
+For information on the apps go to [[Hotspot apps]]  
 
